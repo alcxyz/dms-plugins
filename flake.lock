@@ -3,11 +3,11 @@
     "aiusage": {
       "flake": false,
       "locked": {
-        "lastModified": 1793637426,
-        "narHash": "sha256-4DEceCvLgYalWwmwf69KVWFwUIFR6LVIFG3pauQ2NfU=",
+        "lastModified": 1798195644,
+        "narHash": "sha256-5X5ke0Gk23f+AH6IoAaz3kkzRfAWSdjFpVzxWQy6MjQ=",
         "owner": "alcxyz",
         "repo": "DankAIUsage",
-        "rev": "3c11686bfc9261001ab881b53ec073ca0ead179e",
+        "rev": "502e4c91e395c5822d562969695b570eb4a6958e",
         "type": "github"
       },
       "original": {
@@ -173,11 +173,11 @@
     "spotify": {
       "flake": false,
       "locked": {
-        "lastModified": 1790230905,
-        "narHash": "sha256-RB4kHxyiRhYvj9iyQPZ82QgWoD1gYlO8zpgoJJWvuXs=",
+        "lastModified": 1798195250,
+        "narHash": "sha256-H4PFzkqsx2RiULjO2Zz8bJa6IRhajkqegecwN4uHnAk=",
         "owner": "alcxyz",
         "repo": "DankSpotify",
-        "rev": "8b1c5daa70638782a8fbdaa8749a9ea3ba77daf1",
+        "rev": "846cf5cd4e8e9d4f4e230a91341d66244bc74e09",
         "type": "github"
       },
       "original": {
@@ -207,11 +207,11 @@
     "vault": {
       "flake": false,
       "locked": {
-        "lastModified": 1790720490,
-        "narHash": "sha256-gQsPlcvH1kyCPikA8Yx63QJAecIMxTL9fMZ73dlyGls=",
+        "lastModified": 1798195968,
+        "narHash": "sha256-8jAy13Hux9niEHRkibxZ5L7i4UL+8KQti3s/Dril3pY=",
         "owner": "alcxyz",
         "repo": "DankVault",
-        "rev": "15dfc3f24790f004d1145749f8eb953166075626",
+        "rev": "add9b48c301429a31848d82025e15686e7fd7696",
         "type": "github"
       },
       "original": {
