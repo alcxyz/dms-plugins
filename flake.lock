@@ -3,11 +3,11 @@
     "aiusage": {
       "flake": false,
       "locked": {
-        "lastModified": 1798195644,
-        "narHash": "sha256-5X5ke0Gk23f+AH6IoAaz3kkzRfAWSdjFpVzxWQy6MjQ=",
+        "lastModified": 1798212155,
+        "narHash": "sha256-fQSr9/jYHFw9838aZxZ3wStcFAu0cYXkFbiaiiMMiK0=",
         "owner": "alcxyz",
         "repo": "DankAIUsage",
-        "rev": "502e4c91e395c5822d562969695b570eb4a6958e",
+        "rev": "4b86f22a16f8789cc8a7e3cdcfd44432bc9fb8ab",
         "type": "github"
       },
       "original": {
@@ -37,11 +37,11 @@
     "dankcalendar": {
       "flake": false,
       "locked": {
-        "lastModified": 1790230881,
-        "narHash": "sha256-oJCKcZJw2Bi5rKqxw4G0zbQNZiNoZz2IiU06G3yU29A=",
+        "lastModified": 1798222997,
+        "narHash": "sha256-/o4EdpF5sLEzOCmB83iFD9NMqUmIHZVPPGsXd01+9tQ=",
         "owner": "alcxyz",
         "repo": "DankCalendar",
-        "rev": "ba4d507081e9e3412c3d62b8531747ac12983b0b",
+        "rev": "3e4a507fc1118016b5e2ff7bbef7ef8332e5f5f1",
         "type": "github"
       },
       "original": {
@@ -54,11 +54,11 @@
     "danksession": {
       "flake": false,
       "locked": {
-        "lastModified": 1790230900,
-        "narHash": "sha256-8DPFiXlcm2xiIDw5k0D1SuvwrErqvYQXEUKcvPm4KBk=",
+        "lastModified": 1798211106,
+        "narHash": "sha256-fanIC2QcxmhzW5pLLUhRAytMAuKzrl18UTBBJL25SOM=",
         "owner": "alcxyz",
         "repo": "DankSession",
-        "rev": "e367f94b3b950ed0a0986de1c1d185551d3424df",
+        "rev": "31114a0ae40a04ff4a100349dc9338cb2177a023",
         "type": "github"
       },
       "original": {
@@ -71,11 +71,11 @@
     "diskusage": {
       "flake": false,
       "locked": {
-        "lastModified": 1790853642,
-        "narHash": "sha256-uEZtpCW4govw4ttzPuOuAwrDyFP81WWaOZHbgitnzt0=",
+        "lastModified": 1798212154,
+        "narHash": "sha256-tFQDs3fQv5oIsI5IWgee53IFOwkJNb8jmaNUWMGM60w=",
         "owner": "alcxyz",
         "repo": "DankDiskUsage",
-        "rev": "2ec3f2ad1169a8227fa08475d7027143bf312e14",
+        "rev": "c159db18a09307b9c350e7a55072724ed4eebd8c",
         "type": "github"
       },
       "original": {
@@ -122,11 +122,11 @@
     "quicksearch": {
       "flake": false,
       "locked": {
-        "lastModified": 1790230892,
-        "narHash": "sha256-JaRbFBRPeS6pYufE3HcNb9tftN1+wqqY+t+Rd8zcY44=",
+        "lastModified": 1798212157,
+        "narHash": "sha256-1n1qVtbRtWFbnOWfaWXCCQMvW5px4s3lGBzGgog1U0k=",
         "owner": "alcxyz",
         "repo": "DankQuickSearch",
-        "rev": "cba2b8f4d9e2c974a6ea2813e479827eab7817a4",
+        "rev": "9eab90557f52eb16c075f9c8270192681ad5c2b0",
         "type": "github"
       },
       "original": {
@@ -173,11 +173,11 @@
     "spotify": {
       "flake": false,
       "locked": {
-        "lastModified": 1798195250,
-        "narHash": "sha256-H4PFzkqsx2RiULjO2Zz8bJa6IRhajkqegecwN4uHnAk=",
+        "lastModified": 1798212160,
+        "narHash": "sha256-eUxUswYMbt6f55ULjG2GkpMqDKcruJbeyvCkCHtrD+I=",
         "owner": "alcxyz",
         "repo": "DankSpotify",
-        "rev": "846cf5cd4e8e9d4f4e230a91341d66244bc74e09",
+        "rev": "a638736ea5e47befaeffa13cc64543aec1182618",
         "type": "github"
       },
       "original": {
@@ -190,11 +190,11 @@
     "translate": {
       "flake": false,
       "locked": {
-        "lastModified": 1790230916,
-        "narHash": "sha256-UGIIA/rQW+vVqroefGXCxiP6BgZO9nY6UeeN3Xjjfok=",
+        "lastModified": 1798212162,
+        "narHash": "sha256-soYVooB6wHhRp5cA44HemJVq3i3dt53IDJVQ3L8W+eI=",
         "owner": "alcxyz",
         "repo": "DankTranslate",
-        "rev": "5f7d40b0902985c4990f3da24f373ba28a0e1895",
+        "rev": "bfad1ea5400bf21cd4e45e940a40451df8848b64",
         "type": "github"
       },
       "original": {
@@ -207,11 +207,11 @@
     "vault": {
       "flake": false,
       "locked": {
-        "lastModified": 1798195968,
-        "narHash": "sha256-8jAy13Hux9niEHRkibxZ5L7i4UL+8KQti3s/Dril3pY=",
+        "lastModified": 1798212164,
+        "narHash": "sha256-0ZvBfjzpVLXbJqz+g3IrT+7z+UMGlbUsxFLz2vRhFZU=",
         "owner": "alcxyz",
         "repo": "DankVault",
-        "rev": "add9b48c301429a31848d82025e15686e7fd7696",
+        "rev": "1b6ae8b88ea6f7360cd7b88773a5cc1402f03d21",
         "type": "github"
       },
       "original": {
