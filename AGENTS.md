@@ -52,3 +52,5 @@ When creating or modifying an owned plugin:
 - keep build identity copies aligned with `templates/build-identity/` and run
   `scripts/check-build-identity.sh` when changing plugin packaging; stamp only
   packaged manifests, never the tracked release version.
+- keep the AUR files of plugins with a package aligned with `templates/aur/` and
+  run `scripts/check-aur-package.sh` when changing them (ADR-005).

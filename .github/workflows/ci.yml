@@ -24,7 +24,8 @@ jobs:
       - name: Check maintenance scripts
         run: |
           bash -n scripts/check-plugin-ci.sh
-          shellcheck scripts/check-plugin-ci.sh
+          shellcheck scripts/check-plugin-ci.sh scripts/check-aur-package.sh templates/aur/scripts/*.sh templates/aur/tests/*.sh
+          bash templates/aur/tests/test_aur_publish.sh
           python3 -m unittest discover -s scripts/tests -v
 
   drift:
@@ -52,3 +53,5 @@ jobs:
           path: ${{ matrix.plugin }}
       - name: Check canonical workflow
         run: bash scripts/check-plugin-ci.sh '${{ matrix.plugin }}'
+      - name: Check shared AUR files
+        run: bash scripts/check-aur-package.sh '${{ matrix.plugin }}'
