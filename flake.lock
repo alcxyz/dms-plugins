@@ -147,6 +147,7 @@
         "firstparty": "firstparty",
         "quicksearch": "quicksearch",
         "screenshot": "screenshot",
+        "skillmonitor": "skillmonitor",
         "spotify": "spotify",
         "translate": "translate",
         "vault": "vault",
@@ -167,6 +168,23 @@
         "owner": "JDKamalakar",
         "repo": "DMS-Screenshot",
         "rev": "663eecc48d8532143c5995148aa561122d6bfd7e",
+        "type": "github"
+      }
+    },
+    "skillmonitor": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798856910,
+        "narHash": "sha256-OyLMJhbXJVBgj4377OqqKWojrWmyLYQ8U9kinCrMSMk=",
+        "owner": "alcxyz",
+        "repo": "DankSkillMonitor",
+        "rev": "80f616cbea252c8fa03d025c6754e14064c10a2f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alcxyz",
+        "ref": "dev",
+        "repo": "DankSkillMonitor",
         "type": "github"
       }
     },

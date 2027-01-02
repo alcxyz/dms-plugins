@@ -40,6 +40,11 @@
       url = "github:alcxyz/DankSession/main";
       flake = false;
     };
+    skillmonitor = {
+      # Until its first release.
+      url = "github:alcxyz/DankSkillMonitor/dev";
+      flake = false;
+    };
     diskusage = {
       url = "github:alcxyz/DankDiskUsage/main";
       flake = false;

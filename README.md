@@ -11,7 +11,7 @@ the flake pins their upstreams (ADR-004).
 ## Development builds
 
 The canonical files in `templates/build-identity/` are copied into DankAIUsage,
-DankCalendar, DankDiskUsage, DankQuickSearch, DankSession,
+DankCalendar, DankDiskUsage, DankQuickSearch, DankSession, DankSkillMonitor,
 DankSpotify, DankTranslate and DankVault. Each repository supplies a small
 `packaging.json` selecting its installed directory and optional Go helper.
 

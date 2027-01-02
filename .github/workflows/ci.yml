@@ -41,6 +41,7 @@ jobs:
           - DankDiskUsage
           - DankQuickSearch
           - DankSession
+          - DankSkillMonitor
           - DankSpotify
           - DankTranslate
           - DankVault

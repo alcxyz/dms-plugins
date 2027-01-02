@@ -4,7 +4,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 TEMPLATE="$ROOT/templates/build-identity"
 plugins=("$@")
 if [ "${#plugins[@]}" -eq 0 ]; then
-  plugins=(DankAIUsage DankCalendar DankDiskUsage DankQuickSearch DankSession DankSpotify DankTranslate DankVault)
+  plugins=(DankAIUsage DankCalendar DankDiskUsage DankQuickSearch DankSession DankSkillMonitor DankSpotify DankTranslate DankVault)
 fi
 status=0
 for plugin in "${plugins[@]}"; do

@@ -82,7 +82,7 @@ Syncing requires each target clone to be on `dev` and refuses to overwrite local
 workflow edits; worktree clones are supported.
 
 Aggregate GitHub CI runs offline regression tests for the workflow's manifest
-and tag scripts and checks the eight owned source repositories' `dev` workflows
+and tag scripts and checks the owned source repositories' `dev` workflows
 against the template on pushes, pull requests, and daily. Upstream forks,
 including DankDisplayControl, are excluded
 ([ADR-004](ADR-004-local-upstream-fork-layout.md)). When adding an owned source repository, add it to the drift job's
